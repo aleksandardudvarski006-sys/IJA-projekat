@@ -1,0 +1,21 @@
+a:hover {
+    opacity:80%;
+    
+}
+ #slika1 {
+    margin-left: 20%;
+    
+    
+ }
+
+ #slika {
+    margin-left: 30px;
+ }
+
+ a {
+    color: red;
+}
+
+a:hover {
+    color:silver;
+}

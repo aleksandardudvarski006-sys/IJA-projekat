@@ -1,0 +1,20 @@
+a:hover {
+    opacity:80%;
+    
+}
+
+.link {
+    color: red;
+}
+
+.link:hover {
+    color:silver;
+}
+
+ a {
+    color: red;
+}
+
+a:hover {
+    color:silver;
+}
